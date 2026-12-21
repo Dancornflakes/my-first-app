@@ -81,7 +81,7 @@ def show_result_dialog(ans1, ans2):
     else:
         st.error(f"❌ ข้อ 2: ยังไม่ถูกต้อง (คุณตอบ '{u_ans2}')")
 
-        if u_ans1 == "dog":
+    if u_ans1 == "dog":
         st.success("✅ ข้อ 3: ถูกต้อง")
         score += 1
     else:
@@ -94,7 +94,7 @@ def show_result_dialog(ans1, ans2):
     else:
         st.error(f"❌ ข้อ 4: ยังไม่ถูกต้อง (คุณตอบ '{u_ans4}')")
 
-        if u_ans1 == "milk":
+    if u_ans1 == "milk":
         st.success("✅ ข้อ 5: ถูกต้อง")
         score += 1
     else:
@@ -107,7 +107,7 @@ def show_result_dialog(ans1, ans2):
     else:
         st.error(f"❌ ข้อ 6: ยังไม่ถูกต้อง (คุณตอบ '{u_ans6}')")
 
-        if u_ans1 == "bad":
+    if u_ans1 == "bad":
         st.success("✅ ข้อ 7: ถูกต้อง")
         score += 1
     else:
@@ -120,7 +120,7 @@ def show_result_dialog(ans1, ans2):
     else:
         st.error(f"❌ ข้อ 8: ยังไม่ถูกต้อง (คุณตอบ '{u_ans8}')")
 
-        if u_ans1 == "happiness":
+    if u_ans1 == "happiness":
         st.success("✅ ข้อ 9: ถูกต้อง")
         score += 1
     else:

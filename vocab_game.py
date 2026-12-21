@@ -3,6 +3,8 @@ import streamlit as st
 
 st.title("⏱️ เกมเติมศัพท์จับเวลา")
 
+    st.session_state.ans1_val = ""
+    st.session_state.ans2_val = ""
 
 
 

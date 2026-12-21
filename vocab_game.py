@@ -3,8 +3,29 @@ import streamlit as st
 
 st.title("⏱️ เกมเติมศัพท์จับเวลา")
 
+
+# 1. กำหนดค่าเริ่มต้นใน session_state ถ้ายังไม่มี
+if "ans1_val" not in st.session_state:
     st.session_state.ans1_val = ""
+if "ans2_val" not in st.session_state:
     st.session_state.ans2_val = ""
+if "ans3_val" not in st.session_state:
+    st.session_state.ans1_val = ""
+if "ans4_val" not in st.session_state:
+    st.session_state.ans2_val = ""
+if "ans5_val" not in st.session_state:
+    st.session_state.ans1_val = ""
+if "ans6_val" not in st.session_state:
+    st.session_state.ans2_val = ""
+if "ans7_val" not in st.session_state:
+    st.session_state.ans1_val = ""
+if "ans8_val" not in st.session_state:
+    st.session_state.ans2_val = ""
+if "ans9_val" not in st.session_state:
+    st.session_state.ans1_val = ""
+if "ans10_val" not in st.session_state:
+    st.session_state.ans2_val = ""
+
 
 
 
@@ -12,6 +33,15 @@ st.title("⏱️ เกมเติมศัพท์จับเวลา")
 def reset_game():
     st.session_state.ans1_val = ""  # เคลียร์ค่าช่องข้อ 1
     st.session_state.ans2_val = ""  # เคลียร์ค่าช่องข้อ 2
+    st.session_state.ans3_val = ""
+    st.session_state.ans4_val = ""
+    st.session_state.ans5_val = ""
+    st.session_state.ans6_val = "" 
+    st.session_state.ans7_val = "" 
+    st.session_state.ans8_val = ""  
+    st.session_state.ans9_val = "" 
+    st.session_state.ans10_val = ""  
+    
     st.session_state.start = time.time()  # เริ่มเวลาใหม่
     st.session_state.is_ended = False  # ปิด Dialog
 
@@ -26,26 +56,89 @@ def show_result_dialog(ans1, ans2):
 
     u_ans1 = ans1.strip().lower()
     u_ans2 = ans2.strip().lower()
+    u_ans3 = ans3.strip().lower()
+    u_ans4 = ans4.strip().lower()
+    u_ans5 = ans5.strip().lower()
+    u_ans6 = ans6.strip().lower()
+    u_ans7 = ans7.strip().lower()
+    u_ans8 = ans8.strip().lower()
+    u_ans9 = ans9.strip().lower()
+    u_ans10 = ans10.strip().lower()
+    
+    
 
-    # ตรวจข้อ 1
+    # ตรวจข้อ
     if u_ans1 == "apple":
         st.success("✅ ข้อ 1: ถูกต้อง")
         score += 1
     else:
         st.error(f"❌ ข้อ 1: ยังไม่ถูกต้อง (คุณตอบ '{u_ans1}')")
 
-    # ตรวจข้อ 2
+    # ตรวจข้อ
     if u_ans2 == "fish":
         st.success("✅ ข้อ 2: ถูกต้อง")
         score += 1
     else:
         st.error(f"❌ ข้อ 2: ยังไม่ถูกต้อง (คุณตอบ '{u_ans2}')")
 
-    # ✏️ [พื้นที่สำหรับนักเรียน]: เพิ่มตรวจข้อ 3, 4 ตรงนี้
+        if u_ans1 == "dog":
+        st.success("✅ ข้อ 3: ถูกต้อง")
+        score += 1
+    else:
+        st.error(f"❌ ข้อ 3: ยังไม่ถูกต้อง (คุณตอบ '{u_ans3}')")
 
+    # ตรวจข้อ
+    if u_ans2 == "vegetable":
+        st.success("✅ ข้อ 4: ถูกต้อง")
+        score += 1
+    else:
+        st.error(f"❌ ข้อ 4: ยังไม่ถูกต้อง (คุณตอบ '{u_ans4}')")
+
+        if u_ans1 == "milk":
+        st.success("✅ ข้อ 5: ถูกต้อง")
+        score += 1
+    else:
+        st.error(f"❌ ข้อ 5: ยังไม่ถูกต้อง (คุณตอบ '{u_ans5}')")
+
+    # ตรวจข้อ
+    if u_ans2 == "good":
+        st.success("✅ ข้อ 6: ถูกต้อง")
+        score += 1
+    else:
+        st.error(f"❌ ข้อ 6: ยังไม่ถูกต้อง (คุณตอบ '{u_ans6}')")
+
+        if u_ans1 == "bad":
+        st.success("✅ ข้อ 7: ถูกต้อง")
+        score += 1
+    else:
+        st.error(f"❌ ข้อ 7: ยังไม่ถูกต้อง (คุณตอบ '{u_ans7}')")
+
+    # ตรวจข้อ
+    if u_ans2 == "shirt":
+        st.success("✅ ข้อ 8: ถูกต้อง")
+        score += 1
+    else:
+        st.error(f"❌ ข้อ 8: ยังไม่ถูกต้อง (คุณตอบ '{u_ans8}')")
+
+        if u_ans1 == "happiness":
+        st.success("✅ ข้อ 9: ถูกต้อง")
+        score += 1
+    else:
+        st.error(f"❌ ข้อ 9: ยังไม่ถูกต้อง (คุณตอบ '{u_ans9}')")
+
+    # ตรวจข้อ
+    if u_ans2 == "food":
+        st.success("✅ ข้อ 10: ถูกต้อง")
+        score += 1
+    else:
+        st.error(f"❌ ข้อ 10: ยังไม่ถูกต้อง (คุณตอบ '{u_ans10}')")
+
+
+
+    
     st.info(f"🏆 ได้คะแนนรวม: {score} คะแนน")
 
-    if score == 2:
+    if score == 10:
         st.success("🎉 You win!")
     else:
         st.error("💀 You lose!")
@@ -58,7 +151,7 @@ st.button("🎮 เริ่มเล่นเกม", on_click=reset_game)
 
 # 2. แถบแสดงเวลานับถอยหลัง
 if "start" in st.session_state and not st.session_state.get("is_ended", False):
-    time_left = int(30 - (time.time() - st.session_state.start))
+    time_left = int(60 - (time.time() - st.session_state.start))
 
     if time_left > 0:
         st.error(f"⏳ เหลือเวลา: {time_left} วินาที")
@@ -77,13 +170,51 @@ ans2 = st.text_input(
     "ข้อ 2: Cats love to eat `f _ s h`. 🐟",
     value=st.session_state.ans2_val,
 )
+ans3 = st.text_input(
+    "ข้อ 3: Cat vs D_g ",
+    value=st.session_state.ans1_val,
+)
+ans4 = st.text_input(
+    "ข้อ 4: eating ve _ _ _ _ e is good",
+    value=st.session_state.ans2_val,
+)
+ans5 = st.text_input(
+    "ข้อ 5: Drink m _ _ _ if you want to get taller",
+    value=st.session_state.ans1_val,
+)
+ans6 = st.text_input(
+    "ข้อ 6: AI is g _ _ d",
+    value=st.session_state.ans2_val,
+)
+ans7 = st.text_input(
+    "ข้อ 7: AI is not b _ d",
+    value=st.session_state.ans1_val,
+)
+ans8 = st.text_input(
+    "ข้อ 8: I bought a sh _ _ t",
+    value=st.session_state.ans2_val,
+)
+ans9 = st.text_input(
+    "ข้อ 9: Money buy hap _ _ _ _ _ s",
+    value=st.session_state.ans1_val,
+)
+ans10 = st.text_input(
+    "ข้อ 10: Human love to eat `f _ _  d`.",
+    value=st.session_state.ans2_val,
+)
+
 
 # อัปเดตค่าล่าสุดเข้าตัวแปร
 st.session_state.ans1_val = ans1
 st.session_state.ans2_val = ans2
-
-# ✏️ [พื้นที่สำหรับนักเรียน]: เพิ่มข้อ 3, 4 ตรงนี้
-
+st.session_state.ans3_val = ans3
+st.session_state.ans4_val = ans4
+st.session_state.ans5_val = ans5
+st.session_state.ans6_val = ans6
+st.session_state.ans7_val = ans7
+st.session_state.ans8_val = ans8
+st.session_state.ans9_val = ans9
+st.session_state.ans10_val = ans10
 
 # 4. ปุ่มส่งคำตอบ
 if "start" in st.session_state and not st.session_state.get("is_ended", False):
@@ -96,9 +227,9 @@ if "start" in st.session_state and not st.session_state.get("is_ended", False):
 
 # 5. แสดง Dialog ผลลัพธ์
 if st.session_state.get("is_ended", False):
-    show_result_dialog(ans1, ans2)
+    show_result_dialog(ans1, ans2, ans3, ans4, ans5, ans6, ans7, ans8, ans9, ans10)
 
 st.divider()
-st.write("นางสาวดีใจ ยิ้มแย้ม เลขที่ 5 ม.4/5")
+st.write("Dan Wongchai Saensuwong เลขที่ 41 ม.4/5")
 
 

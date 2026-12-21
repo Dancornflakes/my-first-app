@@ -4,28 +4,9 @@ import streamlit as st
 st.title("⏱️ เกมเติมศัพท์จับเวลา")
 
 
-# 1. กำหนดค่าเริ่มต้นใน session_state ถ้ายังไม่มี
-if "ans1_val" not in st.session_state:
-    st.session_state.ans1_val = ""
-if "ans2_val" not in st.session_state:
-    st.session_state.ans2_val = ""
-if "ans3_val" not in st.session_state:
-    st.session_state.ans1_val = ""
-if "ans4_val" not in st.session_state:
-    st.session_state.ans2_val = ""
-if "ans5_val" not in st.session_state:
-    st.session_state.ans1_val = ""
-if "ans6_val" not in st.session_state:
-    st.session_state.ans2_val = ""
-if "ans7_val" not in st.session_state:
-    st.session_state.ans1_val = ""
-if "ans8_val" not in st.session_state:
-    st.session_state.ans2_val = ""
-if "ans9_val" not in st.session_state:
-    st.session_state.ans1_val = ""
-if "ans10_val" not in st.session_state:
-    st.session_state.ans2_val = ""
-
+for i in range(1, 11):
+    if f"ans{i}_val" not in st.session_state:
+        st.session_state[f"ans{i}_val"] = ""
 
 
 

@@ -81,53 +81,53 @@ def show_result_dialog(ans1, ans2, ans3, ans4, ans5, ans6, ans7, ans8, ans9, ans
     else:
         st.error(f"❌ ข้อ 2: ยังไม่ถูกต้อง (คุณตอบ '{u_ans2}')")
 
-    if u_ans1 == "dog":
+    if u_ans3 == "dog":
         st.success("✅ ข้อ 3: ถูกต้อง")
         score += 1
     else:
         st.error(f"❌ ข้อ 3: ยังไม่ถูกต้อง (คุณตอบ '{u_ans3}')")
 
     # ตรวจข้อ
-    if u_ans2 == "vegetable":
+    if u_ans4 == "vegetable":
         st.success("✅ ข้อ 4: ถูกต้อง")
         score += 1
     else:
         st.error(f"❌ ข้อ 4: ยังไม่ถูกต้อง (คุณตอบ '{u_ans4}')")
 
-    if u_ans1 == "milk":
+    if u_ans5 == "milk":
         st.success("✅ ข้อ 5: ถูกต้อง")
         score += 1
     else:
         st.error(f"❌ ข้อ 5: ยังไม่ถูกต้อง (คุณตอบ '{u_ans5}')")
 
     # ตรวจข้อ
-    if u_ans2 == "good":
+    if u_ans6 == "good":
         st.success("✅ ข้อ 6: ถูกต้อง")
         score += 1
     else:
         st.error(f"❌ ข้อ 6: ยังไม่ถูกต้อง (คุณตอบ '{u_ans6}')")
 
-    if u_ans1 == "bad":
+    if u_ans7 == "bad":
         st.success("✅ ข้อ 7: ถูกต้อง")
         score += 1
     else:
         st.error(f"❌ ข้อ 7: ยังไม่ถูกต้อง (คุณตอบ '{u_ans7}')")
 
     # ตรวจข้อ
-    if u_ans2 == "shirt":
+    if u_ans8 == "shirt":
         st.success("✅ ข้อ 8: ถูกต้อง")
         score += 1
     else:
         st.error(f"❌ ข้อ 8: ยังไม่ถูกต้อง (คุณตอบ '{u_ans8}')")
 
-    if u_ans1 == "happiness":
+    if u_ans9 == "happiness":
         st.success("✅ ข้อ 9: ถูกต้อง")
         score += 1
     else:
         st.error(f"❌ ข้อ 9: ยังไม่ถูกต้อง (คุณตอบ '{u_ans9}')")
 
     # ตรวจข้อ
-    if u_ans2 == "food":
+    if u_ans10 == "food":
         st.success("✅ ข้อ 10: ถูกต้อง")
         score += 1
     else:
@@ -172,35 +172,35 @@ ans2 = st.text_input(
 )
 ans3 = st.text_input(
     "ข้อ 3: Cat vs D_g ",
-    value=st.session_state.ans1_val,
+    value=st.session_state.ans3_val,
 )
 ans4 = st.text_input(
     "ข้อ 4: eating ve _ _ _ _ e is good",
-    value=st.session_state.ans2_val,
+    value=st.session_state.ans4_val,
 )
 ans5 = st.text_input(
     "ข้อ 5: Drink m _ _ _ if you want to get taller",
-    value=st.session_state.ans1_val,
+    value=st.session_state.ans5_val,
 )
 ans6 = st.text_input(
     "ข้อ 6: AI is g _ _ d",
-    value=st.session_state.ans2_val,
+    value=st.session_state.ans6_val,
 )
 ans7 = st.text_input(
     "ข้อ 7: AI is not b _ d",
-    value=st.session_state.ans1_val,
+    value=st.session_state.ans7_val,
 )
 ans8 = st.text_input(
     "ข้อ 8: I bought a sh _ _ t",
-    value=st.session_state.ans2_val,
+    value=st.session_state.ans8_val,
 )
 ans9 = st.text_input(
     "ข้อ 9: Money buy hap _ _ _ _ _ s",
-    value=st.session_state.ans1_val,
+    value=st.session_state.ans9_val,
 )
 ans10 = st.text_input(
     "ข้อ 10: Human love to eat `f _ _  d`.",
-    value=st.session_state.ans2_val,
+    value=st.session_state.ans10_val,
 )
 
 
